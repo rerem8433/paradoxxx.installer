@@ -128,8 +128,8 @@
 	"description": "Logiciel permettant le dépannage à distance d'un ordinateur, nécessite de communiquer au technicien l'ID qui apparaît.",
 	"url": "https://download.anydesk.com/anydesk.dmg",
 	"logo": "https://anydesk.com/_static/img/logos/anydesk-logo-white-red-ec4e3a.png",
-	"site": "https://anydesk.com/fr"
-	"screenshot": "https://img.utdstc.com/screen/d51/f2c/d51f2c98813fca69104ebf6936390fe3ac57bc1656d4dcb1e61cddab90a6b2ae:600",
+	"site": "https://anydesk.com/fr",
+	"screenshot": "https://img.utdstc.com/screen/d51/f2c/d51f2c98813fca69104ebf6936390fe3ac57bc1656d4dcb1e61cddab90a6b2ae:600"
 },
 {
 "title": " Tutoriel - Verificateur Resolveur DNS",
