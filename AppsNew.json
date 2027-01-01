@@ -185,19 +185,11 @@
 	"category": "Navigateurs"
 },
 {
-"title": "Stremio 📱",
-	"description": "Le meilleur logiciel/lecteur pour télécharger des films/séries sur Android TV. Fonctionnement avec torrentio recommandé : installer d'abord Stremio puis revenir ici et laissé appuyer sur OK pour télécharger *torrentio*.\nAu premier écran, choisissez Se connecter puis Guest login tout en bas.",
-	"url": "https://dl.strem.io/android/v2.3.2-android/com.stremio.one-2.3.2-5048578-armeabi-v7a.apk",
+"title": "Stremio 📱 https://tinyurl.com/stremiotorrentio",
+	"description": "Le meilleur logiciel/lecteur pour télécharger des films/séries sur Android TV.\nAu premier écran, choisissez *Already have an account, Log in* puis sur *Guest login* tout en bas.\n Fonctionnement avec torrentio recommandé : installer d'abord Stremio puis revenir ici et laissé appuyer sur OK pour télécharger *torrentio*.",
+	"url": "https://dl.strem.io/android/v2.7.1-android/com.stremio.one-2.7.1-21748577-armeabi-v7a.apk",
 	"app_review": "stremio://torrentio.strem.fun/providers=yts,eztv,rarbg,1337x,thepiratebay,kickasstorrents,torrentgalaxy,magnetdl,torrent9|language=french/manifest.json",
 	"ver": "2.7.1",
-	"category": "Multimédia"
-},
-{
-"title": "Stremio 📺",
-	"description": "Le meilleur logiciel/lecteur pour télécharger des films/séries sur Android TV. Fonctionnement avec torrentio recommandé : installer d'abord Stremio puis revenir ici et laissé appuyer sur OK pour télécharger *torrentio*.\nAu premier écran, choisissez Se connecter puis Guest login tout en bas.",
-	"url": "https://dl.strem.io/android/v1.14.1-androidTV/com.stremio.one-1.14.1-102448577-armeabi-v7a.apk",
-	"app_review": "stremio://torrentio.strem.fun/providers=yts,eztv,rarbg,1337x,thepiratebay,kickasstorrents,torrentgalaxy,magnetdl,torrent9|language=french/manifest.json",
-	"ver": "1.14.1",
 	"category": "Multimédia"
 },
 {
